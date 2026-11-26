@@ -1,4 +1,4 @@
-# ![Hi, I’m Ilias. Python, SQL and Docker.](./assets/animated-profile.gif)
+# ![Hi, I’m Ilias. Python, SQL and Docker.](./assets/profile-banner-docker.gif)
 
 ## About me
 
